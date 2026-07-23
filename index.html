@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Download</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #050505;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        .content {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 40px;
+        }
+
+        .logo {
+            max-width: 350px;
+            width: 100%;
+            height: auto;
+        }
+
+        .button-group {
+            display: flex;
+            gap: 12px;
+            align-items: stretch;
+        }
+
+        .btn {
+            background-color: #0a0a0a;
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 18px;
+            font-weight: 600;
+            border-radius: 12px;
+            border: 1px solid #2a2a2a;
+            letter-spacing: 0.5px;
+            transition: background-color 0.2s ease, border-color 0.2s ease;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .btn:hover {
+            background-color: #1a1a1a;
+            border-color: #3a3a3a;
+        }
+
+        .btn:active {
+            background-color: #222222;
+        }
+
+        .download-btn {
+            padding: 14px 90px;
+        }
+
+        .icon-btn {
+            width: 55px;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .icon-btn svg {
+            width: 34px;
+            height: 34px;
+            display: block;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="content">
+        <img src="https://i.ibb.co/qFjkqHPP/1.png" alt="Logo" class="logo">
+        
+        <div class="button-group">
+            <a href="https://discord.com" target="_blank" class="btn download-btn">Download</a>
+            
+            <a href="https://prismlauncher.org/" target="_blank" class="btn icon-btn" title="Prism Launcher">
+                <svg viewBox="1.25 0.45 10.2 11.8" xmlns="http://www.w3.org/2000/svg">
+                  <g stroke-width=".26458">
+                    <path d="m6.35 6.35" fill="#99cd61" />
+                    <path d="m6.35 0.52917-2.5208 4.3656 2.5208 1.4552 2.5203-1.4552 0.10955-3.0996c-1.1511-0.66459-2.3388-1.2661-2.6298-1.2661z" fill="#df6277" />
+                    <path d="m8.9798 1.7952-2.6298 4.5548 2.5203 1.4552 2.5208-4.3656c-0.14552-0.25205-1.2601-0.97975-2.4112-1.6443z" fill="#fb9168" />
+                    <path d="m11.391 3.4396-5.041 2.9104 2.5203 1.4552 2.7389-1.4552c0-1.3292-0.07255-2.6584-0.21808-2.9104z" fill="#f3db6c" />
+                    <path d="m6.35 6.35v2.9104h5.041c0.14552-0.25205 0.21807-1.5812 0.21808-2.9104z" fill="#7ab392" />
+                    <path d="m6.35 6.35v2.9104l2.6298 1.6443c1.1511-0.66459 2.2657-1.3923 2.4112-1.6443z" fill="#4b7cbc" />
+                    <path d="m6.35 6.35-2.5208 1.4552 2.5208 4.3656c0.29104 0 1.4787-0.60148 2.6298-1.2661z" fill="#6f488c" />
+                    <path d="m3.8292 4.8948-2.5203 4.3656c0.29104 0.5041 4.459 2.9104 5.041 2.9104v-5.8208z" fill="#4d3f33" />
+                    <path d="m1.309 3.4396c-0.29104 0.5041-0.29104 5.3167 0 5.8208l5.041-2.9104v-2.9104z" fill="#7a573b" />
+                    <path d="m6.35 0.52917c-0.58208-2e-8 -4.75 2.4063-5.041 2.9104l5.041 2.9104z" fill="#99cd61" />
+                  </g>
+                  <g transform="matrix(.88 0 0 .88 -10.906 -1.2421)">
+                    <g transform="translate(13.26 2.2776)">
+                      <path transform="matrix(.96975 0 0 .96975 .1921 .1921)" d="m6.3498 2.9393c-0.34105 0-2.7827 1.4099-2.9532 1.7052l2.9532 5.1157 2.9538-5.1157c-0.17052-0.29535-2.6127-1.7052-2.9538-1.7052z" fill="#fff" stroke-width=".26458" />
+                    </g>
+                    <path d="m16.746 6.9737 2.8639 4.9609c0.33073 0 2.6991-1.3672 2.8644-1.6536 0.16536-0.28642 0.16536-3.0209 0-3.3073l-2.8644 1.6536z" fill="#dfdfdf" stroke-width=".26458" />
+                  </g>
+                  <path d="m3.8299 4.8948c-0.14551 0.25205-0.14553 2.6584 0 2.9104 0.14553 0.25204 2.2292 1.4552 2.5203 1.4552v-2.9104z" fill="#d6d2d2" stroke-width=".26458" />
+                </svg>
+            </a>
+        </div>
+    </div>
+
+</body>
+</html>
